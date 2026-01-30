@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  /* This creates a class called 'text-olx-blue' and 'bg-olx-blue' */
+  --color-olx-blue: #002f34;
+  --color-olx-yellow: #ffce32;
+  
+  /* Adding a custom font */
+  --font-display: "Satoshi", "sans-serif";
+}

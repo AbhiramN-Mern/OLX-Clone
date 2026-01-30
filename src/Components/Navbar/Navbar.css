@@ -1,0 +1,499 @@
+/* --- Main Container --- */
+.navbarParent {
+    width: 100%;
+    background-color: #eff1f3;
+    /* Light grey background like OG */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+}
+
+.navbarChild {
+    width: 100%;
+    /* CHANGED: Full width */
+    max-width: 100%;
+    /* CHANGED: Remove 1280px limit */
+    padding: 10px 20px;
+    /* Add padding to sides instead of empty space */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background-color: #eff1f3;
+}
+
+/* --- 1. Logo --- */
+.logoImg {
+    width: 48px;
+    cursor: pointer;
+}
+
+/* --- 2. Location Search (Left) --- */
+.locationSearch {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    /* Slightly wider */
+    height: 48px;
+    background: #fff;
+    border: 2px solid #002f34;
+    /* Dark Teal Border */
+    border-radius: 4px;
+    /* Keeping slightly squared as per OG image, or use 24px for full oval */
+    padding: 0 8px;
+}
+
+/* To make it fully oval like the screenshot, use this instead: */
+/* .locationSearch { border-radius: 24px; border-color: #23e5db; } */
+/* Based on your OG image, the borders are actually white/light grey with a shadow in some versions, 
+   but the screenshot shows a distinct outline. I will set it to the standard OLX style: */
+
+.locationSearch {
+    border: 2px solid #dae1e1;
+    border-radius: 25px;
+    /* Standard OLX is 4px, but if you want oval use 24px */
+}
+
+/* If you want the EXACT "Blue Theme" highlight on focus: */
+.locationSearch:focus-within {
+    border-color: #23e5db;
+    /* Cyan Blue focus color */
+}
+
+.locationSearch input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #002f34;
+    margin-left: 8px;
+    margin-right: 9px;
+}
+
+.searchIcon {
+    width: 18px;
+    opacity: 0.5;
+}
+
+.arrowIcon {
+    width: 25px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    padding-left: 9px;
+}
+
+.locationSearch:hover .arrowIcon {
+    transform: rotate(180deg);
+}
+
+/* --- 3. Product Search (Center) --- */
+.productSearch {
+    flex-grow: 1;
+    height: 48px;
+    border: 2px solid #e7f6f7;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    overflow: hidden;
+}
+
+.productSearch:focus-within {
+    border-color: #23e5db;
+    /* Cyan Blue focus */
+}
+
+.productSearch input {
+    flex-grow: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding-left: 12px;
+    font-size: 16px;
+    color: #002f34;
+}
+
+.searchButton {
+    width: 48px;
+    height: 100%;
+    background-color: #5c90e8;
+    color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.searchButton img {
+    width: 24px;
+    /* Larger icon inside button */
+    filter: invert(1);
+}
+
+/* --- 4. Language --- */
+.languageSection {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-weight: 700;
+    color: #002f34;
+    min-width: 80px;
+    /* Prevent squishing */
+}
+
+.langText {
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* --- 5. User Actions (Icons) --- */
+.userActions {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    /* CHANGED: More space between icons */
+}
+
+.actionItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    color: #002f34;
+    min-width: 60px;
+}
+
+.actionItem img {
+    width: 24px;
+    /* CHANGED: Larger Icons */
+    height: 24px;
+    object-fit: contain;
+}
+
+.actionItem2 img {
+    width: 38px;
+    /* CHANGED: Larger Icons */
+    height: 35px;
+    object-fit: contain;
+}
+
+.actionItem3 img {
+    width: 34px;
+    /* CHANGED: Larger Icons */
+    height: 25px;
+    object-fit: contain;
+}
+
+.actionItem span {
+    font-size: 14px;
+    /* CHANGED: Larger Text */
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+.bellIcon {
+    width: 33px;
+    size: 100px;
+}
+
+/* Notification bell specific size */
+
+/* --- Profile & Dropdown --- */
+.profileSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    position: relative;
+    margin-left: 10px;
+}
+
+.userAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dropdownMenu {
+    display: none;
+    position: absolute;
+    top: 55px;
+    right: 0;
+    background: white;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    overflow: hidden;
+    z-index: 101;
+}
+
+/* .profileSection:hover .dropdownMenu {
+    display: block;
+} */
+
+.greeting {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+    color: #777;
+    font-weight: bold;
+}
+
+.menuItem {
+    padding: 15px;
+    font-size: 15px;
+    color: #002f34;
+    cursor: pointer;
+}
+
+.menuItem:hover {
+    background: #f2f4f5;
+}
+
+/* --- Login Text --- */
+.loginSection span {
+    font-weight: 700;
+    font-size: 16px;
+    border-bottom: 2px solid #002f34;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+/* --- 6. Colorful Sell Button (OG Look) --- */
+.sellButtonWrapper {
+    cursor: pointer;
+    background: linear-gradient(to right, #3a77ff, #23e5db, #ffce32);
+    padding: 5px;
+    border-radius: 24px;
+    display: inline-block;
+    transition: transform 0.1s;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* Added Shadow */
+}
+
+.sellButtonWrapper:hover {
+    transform: scale(1.02);
+}
+
+.sellButtonBody {
+    background: #fff;
+    border-radius: 20px;
+    padding: 0 20px;
+    /* Wider button */
+    height: 40px;
+    /* Taller button */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #002f34;
+    font-size: 15px;
+}
+
+/* --- Hamburger Menu (Mobile Only) --- */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1002;
+    margin-left: auto;
+}
+
+.hamburger .bar {
+    width: 100%;
+    height: 3px;
+    background-color: #002f34;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.hamburger .bar.open:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+}
+
+.hamburger .bar.open:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger .bar.open:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -6px);
+}
+
+/* --- Navigation Links Wrapper --- */
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+/* --- User Actions Wrapper --- */
+.userActionsWrapper {
+    display: flex;
+    align-items: center;
+}
+
+/* --- Mobile / Desktop Helpers --- */
+.mobileOnly {
+    display: none;
+}
+
+.desktopOnly {
+    display: block;
+}
+
+/* --- MEDIA QUERIES --- */
+@media (max-width: 1024px) {
+    .navbarChild {
+        gap: 10px;
+        padding: 10px 15px;
+    }
+
+    .locationSearch {
+        width: 220px;
+    }
+
+    .userActions {
+        gap: 15px;
+    }
+
+    .actionItem {
+        min-width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    /* Show Hamburger */
+    .mobileOnly {
+        display: block;
+    }
+
+    .desktopOnly {
+        display: none !important;
+    }
+
+    /* Hide standard navigation links by default for mobile sidebar */
+    .navLinks {
+        position: fixed;
+        right: -100%;
+        top: 0;
+        height: 100vh;
+        width: 85%;
+        /* Slightly wider for better breathing room */
+        max-width: 350px;
+        background-color: #fff;
+        flex-direction: column;
+        align-items: stretch;
+        /* Stretch items horizontally */
+        justify-content: flex-start;
+        /* Pack items at the top */
+        padding: 80px 20px 20px 20px;
+        box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+        z-index: 1001;
+        transition: right 0.3s ease-in-out;
+        gap: 15px;
+        /* Consistent gap */
+        overflow-y: auto;
+    }
+
+    .navLinks.active {
+        right: 0;
+    }
+
+    /* Fix Search Bars stretching vertically */
+    .locationSearch {
+        width: 100%;
+        margin-top: 0;
+        flex-grow: 0;
+        /* IMPORTANT: Don't stretch vertically */
+        height: 48px;
+    }
+
+    .productSearch {
+        width: 100%;
+        flex-grow: 0;
+        /* IMPORTANT: Don't stretch vertically */
+        height: 48px;
+    }
+
+    .searchButton {
+        width: 48px;
+    }
+
+    /* User Actions Section */
+    .userActionsWrapper {
+        width: 100%;
+        border-top: 1px solid #f2f4f5;
+        margin-top: 10px;
+        padding-top: 20px;
+    }
+
+    .userActions {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 20px;
+    }
+
+    /* Action Items (Wishlist, Chat) */
+    .actionItem,
+    .actionItem3 {
+        flex-direction: row;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 15px;
+        padding: 10px 0;
+        border-bottom: 1px solid #f2f4f5;
+        /* Separators for mobile items */
+    }
+
+    .actionItem:last-child {
+        border-bottom: none;
+    }
+
+    /* Profile Section (My Ads, Logout) */
+    .profileSection {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 0;
+        width: 100%;
+        padding-top: 10px;
+    }
+
+    .profileSection .flex {
+        width: 100%;
+        padding: 10px 0;
+        border-bottom: 1px solid #f2f4f5;
+    }
+
+    .profileSection:hover .dropdownMenu {
+        display: none;
+    }
+
+    /* Sell Button */
+    .sellButtonWrapper {
+        width: 100%;
+        text-align: center;
+        margin-top: auto;
+        /* Push to bottom if space permits, or just standard margin */
+        margin-bottom: 20px;
+    }
+
+    .sellButtonBody {
+        justify-content: center;
+        width: 100%;
+        /* Fill wrapper */
+    }
+}
