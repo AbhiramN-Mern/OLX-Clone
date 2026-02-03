@@ -25,7 +25,7 @@ const Card = ({ item }) => {
           <span className="text-sm text-gray-600">♡</span>
         </div>
       </div>
-
+        
       <div className="p-3">
         <div className="flex items-start justify-between gap-2">
           <h2 className="font-bold text-lg text-olx-blue">₹ {item.price}</h2>

@@ -1,16 +1,45 @@
-# React + Vite
+#  OLX Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A classified ads web application inspired by **OLX**, where users can post, browse, and manage product listings.  
+Built using **React** with **Firebase** for authentication and data handling.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React
+- **Authentication:** Firebase Authentication
+- **Database:** Firebase Firestore
+- **Storage:** Firebase Storage (for product images)
+- **Styling:** CSS / Tailwind /
+---
 
-## Expanding the ESLint configuration
+##  Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User authentication (Sign up / Login / Logout)
+- Post new product ads with images
+- Browse listed products
+- View product details
+- User-specific listings
+- Secure image upload using Firebase Storage
+- Responsive UI
+
+---
+
+##  Authentication
+
+Implemented using **Firebase Authentication**:
+- Email & Password authentication
+- Persistent login sessions
+- Google Login
+
+---
+
+##  Database & Storage
+
+- **Firestore** – Stores product details and user data  
+- **Firebase Storage** – Handles product image uploads
+
+---
+
